@@ -11,3 +11,4 @@
 
 ### Docker Compose
 * [Getting started with docker-compose](https://github.com/blrk/learn-docker.io/blob/master/docker-compose/README.md)
+* [Build a container using docker-compose](https://github.com/blrk/learn-docker.io/blob/master/docker-compose/docker-compose-with-build.md)
