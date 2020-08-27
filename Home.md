@@ -10,4 +10,4 @@
 * [Creating and attaching a Volume with container](https://github.com/blrk/learn-docker.io/blob/master/volumes/attach-volume.md)
 
 ### Docker Compose
-* 
+* [Getting started with docker-compose](https://github.com/blrk/learn-docker.io/blob/master/docker-compose/README.md)
