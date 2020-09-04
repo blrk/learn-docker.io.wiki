@@ -16,3 +16,4 @@
 
 ### docker Swam 
 * [Docker Swarm Basics](https://github.com/blrk/learn-docker.io/blob/master/docker-swarm/README.md)
+* [Swarm Networking](https://github.com/blrk/learn-docker.io/blob/master/docker-swarm/overlay-multi-host-networking.md)
